@@ -1,6 +1,6 @@
 # Hi, I'm Gustavo Souza
 
-I'm a Senior Full-Stack Software Engineer based in Brasília, Brazil, currently working at Housecall Pro. I build web products end to end: data model, APIs, background jobs and the UI on top.
+I'm a Senior Full-Stack Software Engineer based in Brasília, Brazil. I build web products end to end: data model, APIs, background jobs and the UI on top.
 
 ## What I work with
 
@@ -11,9 +11,9 @@ I'm a Senior Full-Stack Software Engineer based in Brasília, Brazil, currently 
 
 ## Experience
 
-- **Software Engineer II, Housecall Pro** (May 2026 to Present). I ship features end to end with Ruby on Rails and React/TypeScript, from tech spec and PostgreSQL schema to APIs, Sidekiq jobs and UI, in an event-driven architecture with Kafka.
-- **Automation Analyst / Fullstack Developer, BTG Pactual** (May 2024 to Feb 2026). I built Python/FastAPI services on AWS for React front ends and integrated internal systems and third-party APIs with Lambda.
-- **RPA Developer, First Decision** (Apr 2023 to May 2024). I built automation systems in Python for public and private clients.
+- **Software Engineer II, Housecall Pro**. I shipped features end to end with Ruby on Rails and React/TypeScript, from tech spec and PostgreSQL schema to APIs, Sidekiq jobs and UI, in an event-driven architecture with Kafka.
+- **Automation Analyst / Fullstack Developer, BTG Pactual**. I built Python/FastAPI services on AWS for React front ends and integrated internal systems and third-party APIs with Lambda.
+- **RPA Developer, First Decision**. I built automation systems in Python for public and private clients.
 
 B.Sc. in Computer Science, UniCEUB, Brasília (2020 to 2023). English: fluent.
 
