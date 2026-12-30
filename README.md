@@ -1,19 +1,62 @@
 <p>
-<a href="https://gstechsolutions.app"><picture>
-  <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="assets/brasilia-dark.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/brasilia-mobile-dark.svg">
-  <source media="(prefers-color-scheme: light) and (min-width: 601px)" srcset="assets/brasilia-light.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/brasilia-mobile-light.svg">
-  <img src="assets/brasilia-light.svg" width="100%" alt="Map of Brasília from above: two curved wings of buildings, like an airplane, below the lake. 212 dots mark sample delivery orders from Repasse, and two of them, in red, did not match.">
-</picture></a>
-<br>
-<sub>Brasília, where I'm based, and the 212 sample orders from the Repasse demo. The two in red did not match. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</sub>
+<a href="https://gstechsolutions.app"><picture
+><source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="assets/header-wide-dark.svg"
+><source media="(prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg"
+><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="assets/header-wide-light.svg"
+><source media="(prefers-color-scheme: light)" srcset="assets/header-mobile-light.svg"
+><img src="assets/header-wide-light.svg" width="100%" align="top" alt="Gustavo Souza, Senior Full-Stack Software Engineer, Brasília, Brazil. Beside the name, a map of Brasília with 212 dots for sample delivery orders, two of them in red."></picture></a><a href="https://gstechsolutions.app"><picture
+><source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="assets/site-wide-dark.svg"
+><source media="(prefers-color-scheme: dark)" srcset="assets/site-mobile-dark.svg"
+><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="assets/site-wide-light.svg"
+><source media="(prefers-color-scheme: light)" srcset="assets/site-mobile-light.svg"
+><img src="assets/site-wide-light.svg" width="100%" align="top" alt="gstechsolutions.app, my software studio in Brasília"></picture></a>
 </p>
 
-I'm **Gustavo Souza**, a Senior Full-Stack Software Engineer based in Brasília, Brazil. I build web products end to end: data model, APIs, background jobs and the UI on top.
+<sub>The map is Brasília, with the 212 sample orders from the Repasse demo. The two in red did not match. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</sub>
+
+I'm **Gustavo Souza**, a Senior Full-Stack Software Engineer based in Brasília, Brazil. I build web products end to end: data model, APIs, background jobs and the UI on top. I'm also the founder of **[GS Tech Solutions](https://gstechsolutions.app)**, which builds custom websites, systems and automations for small and mid-sized businesses.
 
 - LinkedIn: [linkedin.com/in/gustavosouza341](https://www.linkedin.com/in/gustavosouza341)
 - Email: [gustavo.dev.souza@gmail.com](mailto:gustavo.dev.souza@gmail.com)
+- Further down: [what I work with](#user-content-what-i-work-with) and [experience](#user-content-experience)
+
+## Projects
+
+<p>
+<a href="https://repasse.gstechsolutions.app"><picture
+><source media="(prefers-reduced-motion: reduce) and (min-width: 1012px)" srcset="assets/repasse-wide-still.svg"
+><source media="(prefers-reduced-motion: reduce)" srcset="assets/repasse-mobile-still.svg"
+><source media="(min-width: 1012px)" srcset="assets/repasse-wide.svg"
+><img src="assets/repasse-mobile.svg" width="100%" align="top" alt="Repasse. Payout reconciliation for restaurants that sell on iFood and 99Food: orders, payouts, fees and closing in one place. The scene, with sample data, checks five orders, finds two paid short by R$ 28.20 in total and writes the dispute text."></picture></a>
+</p>
+
+<p>
+<a href="https://github.com/b4lbs/job-hunt-skill"><picture
+><source media="(prefers-reduced-motion: reduce) and (min-width: 1012px)" width="50%" srcset="assets/job-hunt-wide-still.svg"
+><source media="(prefers-reduced-motion: reduce)" srcset="assets/job-hunt-mobile-still.svg"
+><source media="(min-width: 1012px)" width="50%" srcset="assets/job-hunt-wide.svg"
+><img src="assets/job-hunt-mobile.svg" width="100%" align="top" alt="job-hunt-skill. An AI agent skill for running a remote job hunt. It searches many job boards, rejects what does not fit you, tailors your resume without inventing anything, and keeps track of every job so you do not apply twice. The scene stamps job postings GO, CAVEATS, NO_GO and APPLIED."></picture></a><a href="https://gstechsolutions.app/#servicos"><picture
+><source media="(prefers-reduced-motion: reduce) and (min-width: 1012px)" width="50%" srcset="assets/automations-wide-still.svg"
+><source media="(prefers-reduced-motion: reduce)" srcset="assets/automations-mobile-still.svg"
+><source media="(min-width: 1012px)" width="50%" srcset="assets/automations-wide.svg"
+><img src="assets/automations-mobile.svg" width="100%" align="top" alt="Automations and integrations. Repetitive tasks automated, systems integrated and dashboards built. The scene, with sample data, turns a WhatsApp message asking for a quote into a contact assigned to the sales team."></picture></a>
+</p>
+
+<p>
+<a href="https://gstechsolutions.app/demos/perfumaria/"><picture
+><source media="(prefers-reduced-motion: reduce) and (min-width: 1012px)" srcset="assets/perfumery-wide-still.svg"
+><source media="(prefers-reduced-motion: reduce)" srcset="assets/perfumery-mobile-still.svg"
+><source media="(min-width: 1012px)" srcset="assets/perfumery-wide.svg"
+><img src="assets/perfumery-mobile.svg" width="100%" align="top" alt="Custom websites. Landing pages and sites for local businesses, with their own domain and a version built for phones. The scene scrolls the demo site of Vesper, a perfumery, and the bottle turns with the page."></picture></a>
+</p>
+
+<p>
+<a href="https://gstechsolutions.app/demos/cafeteria-oriental/"><picture
+><source media="(min-width: 1012px)" width="50%" srcset="assets/cafe-wide.svg"
+><img src="assets/cafe-mobile.svg" width="100%" align="top" alt="Kumo, Japanese café demo site"></picture></a><a href="https://gstechsolutions.app/demos/relojoaria/"><picture
+><source media="(min-width: 1012px)" width="50%" srcset="assets/watches-wide.svg"
+><img src="assets/watches-mobile.svg" width="100%" align="top" alt="Aureo, watchmaker demo site"></picture></a>
+</p>
 
 ## What I work with
 
@@ -30,30 +73,6 @@ I'm **Gustavo Souza**, a Senior Full-Stack Software Engineer based in Brasília,
 
 B.Sc. in Computer Science, UniCEUB, Brasília (2020 to 2023). English: fluent.
 
-## Open source
-
-### [job-hunt-skill](https://github.com/b4lbs/job-hunt-skill)
-
-<a href="https://github.com/b4lbs/job-hunt-skill"><picture><source media="(min-width: 1012px)" width="360" srcset="assets/job-hunt-skill.svg"><img src="assets/job-hunt-skill.svg" align="right" alt="Three job postings stamped by job-hunt-skill: GO for a remote LATAM contractor role, CAVEATS for one with an unclear contract, NO_GO for a remote job that is US only."></picture></a>An AI agent skill for running a remote job hunt. It searches many job boards, rejects what does not fit you, tailors your resume without inventing anything, and keeps track of every job so you do not apply twice.<br clear="both">
-
 ---
 
-## GS Tech Solutions
-
-Também sou fundador da **[GS Tech Solutions](https://gstechsolutions.app)**, empresa de Brasília que desenvolve sites, sistemas e automações sob medida para pequenas e médias empresas.
-
-### [Repasse](https://repasse.gstechsolutions.app)
-
-<a href="https://repasse.gstechsolutions.app"><picture><source media="(min-width: 1012px)" width="360" srcset="assets/repasse.png"><img src="assets/repasse.png" align="right" alt="Painel do Repasse, exemplo ilustrativo: diferença a contestar de R$ 412,80 em novembro de 2026, em 8 pedidos com repasse abaixo do previsto no iFood e na 99Food."></picture></a>Conciliação financeira para restaurantes que vendem no iFood e no 99Food. Reúne pedidos, repasses, taxas e fechamento em um só lugar.<br clear="both">
-
-### Sites sob medida
-
-<a href="https://gstechsolutions.app/demos/perfumaria/"><picture><source media="(min-width: 1012px)" width="320" srcset="assets/perfumaria.png"><img src="assets/perfumaria.png" align="right" alt="Site de demonstração da Vesper, uma perfumaria: frasco de perfume Nº 04, Cedro e Bergamota, que gira conforme a rolagem."></picture></a>Landing pages e sites para negócios locais, com domínio próprio e versão pensada para celular.
-
-Demonstrações: [perfumaria](https://gstechsolutions.app/demos/perfumaria/), [cafeteria](https://gstechsolutions.app/demos/cafeteria-oriental/) e [relojoaria](https://gstechsolutions.app/demos/relojoaria/).
-
-### Automações e integrações
-
-Automações de tarefas repetitivas, integrações entre sistemas e dashboards.<br clear="both">
-
-Para falar sobre projetos: [gstechsolutions.app](https://gstechsolutions.app) ou [contato@gstechsolutions.app](mailto:contato@gstechsolutions.app).
+Em português: para falar sobre projetos da GS Tech Solutions, acesse [gstechsolutions.app](https://gstechsolutions.app) ou escreva para [contato@gstechsolutions.app](mailto:contato@gstechsolutions.app).
